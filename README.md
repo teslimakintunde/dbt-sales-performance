@@ -48,11 +48,6 @@ Raw data rarely answers executive questions directly. This pipeline models five 
   - **Automated Data Quality & Governance**: Enforced not_null, unique, and v2-nested accepted_values tests, supplemented by custom singular SQL tests and dbt_utils row-count assertions.
 
 
-# End-to-End dbt Lineage Graph (DAG)
-
-The graph below illustrates how raw BigQuery source tables (customers, products, sales) flow through the standardized staging views and fan out into the five core business mart tables:
-
-
 ## How to Run Locally
 
 1. Clone the repository:
@@ -69,7 +64,7 @@ cd dbt-sales-performance/dbt_sales_performance
    dbt deps
    ```
 
-2. **Configure BigQuery profile:**
+2. **Configure BigQuery profile**
 
 3. **Build and test the entire pipeline:**
 
