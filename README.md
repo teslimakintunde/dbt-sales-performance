@@ -2,6 +2,28 @@
 
 An automated, production-grade ELT data engineering pipeline built with dbt (v2), Google BigQuery, and Looker Studio. This project transforms raw, inconsistent e-commerce operational records into tested, partitioned, and business-ready dimensional marts that drive executive decision-making across finance, logistics, marketing, and inventory management.
 
+### End-to-End dbt Lineage Graphs (DAGs)
+The lineage graphs below trace each raw BigQuery source table (products, sales, and customers) through the staging views (stg_*) and intermediate enrichment layer (int_sales_enriched) into the five final business fact tables (fct_*):
+
+### 1. Products Source Pipeline (raw_sales_data.products ➡️ Marts)
+<p align="left">
+  <img src="https://cdn.prod.website-files.com/650ad291fd6cf342753e6a79/6b2b9a95388c20ec60da44d8_products.png" alt="Profile Banner" width="100%"/>
+</p>
+
+### 2. Sales Source Pipeline (raw_sales_data.sales ➡️ Marts)
+<p align="left">
+  <img src="https://cdn.prod.website-files.com/650ad291fd6cf342753e6a79/6b2b9a950428ff4e8d402661_sales_pipeline.png" alt="Profile Banner" width="100%"/>
+</p>
+
+### 3. Customers Source Pipeline (raw_sales_data.customers ➡️ Marts)
+<p align="left">
+  <img src="https://cdn.prod.website-files.com/650ad291fd6cf342753e6a79/6b2b9a95cd7ccc56f2fe86e2_customers_pipeline.png" alt="Profile Banner" width="100%"/>
+</p>
+
+
+
+
+
 ## Business Problems Solved
 
 Raw data rarely answers executive questions directly. This pipeline models five core commercial domains to give leadership actionable visibility into company health:
